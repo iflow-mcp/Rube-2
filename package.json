@@ -1,5 +1,5 @@
 {
-  "name": "@composio/rube-mcp",
+  "name": "@iflow-mcp/rube-mcp",
   "version": "0.0.2",
   "mcpName": "dev.composio.rube/rube",
   "description": "Rube is a Model Context Protocol (MCP) server that connects your AI tools to 500+ apps like Gmail, Slack, GitHub, and Notion. Simply install it in your AI client, authenticate once with your apps, and start asking your AI to perform real actions like 'Send an email' or 'Create a task.'",
@@ -37,6 +37,7 @@
     "email": "support@composio.dev"
   },
   "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.24.3",
     "ajv": "^8.17.1",
     "chalk": "^4.1.2",
     "commander": "^9.5.0",
